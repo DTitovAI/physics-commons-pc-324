@@ -1,0 +1,330 @@
+{
+  "exhaustive": [
+    {
+      "length": 5,
+      "seeds_per_family": {
+        "0": 1,
+        "10100": 5
+      },
+      "tested": 11
+    },
+    {
+      "length": 6,
+      "seeds_per_family": {
+        "0": 1,
+        "10": 2,
+        "100": 3
+      },
+      "tested": 18
+    },
+    {
+      "length": 7,
+      "seeds_per_family": {
+        "0": 1
+      },
+      "tested": 29
+    },
+    {
+      "length": 8,
+      "seeds_per_family": {
+        "0": 1,
+        "10": 2
+      },
+      "tested": 47
+    },
+    {
+      "length": 9,
+      "seeds_per_family": {
+        "0": 1,
+        "100": 3
+      },
+      "tested": 76
+    },
+    {
+      "length": 10,
+      "seeds_per_family": {
+        "0": 1,
+        "10": 2,
+        "10100": 5
+      },
+      "tested": 123
+    },
+    {
+      "length": 11,
+      "seeds_per_family": {
+        "0": 1
+      },
+      "tested": 199
+    },
+    {
+      "length": 12,
+      "seeds_per_family": {
+        "0": 1,
+        "10": 2,
+        "100": 3
+      },
+      "tested": 322
+    },
+    {
+      "length": 13,
+      "seeds_per_family": {
+        "0": 1
+      },
+      "tested": 521
+    },
+    {
+      "length": 14,
+      "seeds_per_family": {
+        "0": 1,
+        "10": 2
+      },
+      "tested": 843
+    },
+    {
+      "length": 15,
+      "seeds_per_family": {
+        "0": 1,
+        "100": 3,
+        "10100": 5
+      },
+      "tested": 1364
+    },
+    {
+      "length": 16,
+      "seeds_per_family": {
+        "0": 1,
+        "10": 2
+      },
+      "tested": 2207
+    },
+    {
+      "length": 17,
+      "seeds_per_family": {
+        "0": 1
+      },
+      "tested": 3571
+    },
+    {
+      "length": 18,
+      "seeds_per_family": {
+        "0": 1,
+        "10": 2,
+        "100": 3
+      },
+      "tested": 5778
+    }
+  ],
+  "independent_graph_checks": {
+    "graph_seed_pairs": 13224,
+    "labelled_graphs": 1099,
+    "paths": [
+      {
+        "length": 5,
+        "seeds": 2,
+        "tested": 13
+      },
+      {
+        "length": 6,
+        "seeds": 1,
+        "tested": 21
+      },
+      {
+        "length": 7,
+        "seeds": 3,
+        "tested": 34
+      },
+      {
+        "length": 8,
+        "seeds": 0,
+        "tested": 55
+      },
+      {
+        "length": 9,
+        "seeds": 3,
+        "tested": 89
+      },
+      {
+        "length": 10,
+        "seeds": 1,
+        "tested": 144
+      },
+      {
+        "length": 11,
+        "seeds": 1,
+        "tested": 233
+      },
+      {
+        "length": 12,
+        "seeds": 3,
+        "tested": 377
+      },
+      {
+        "length": 13,
+        "seeds": 1,
+        "tested": 610
+      },
+      {
+        "length": 14,
+        "seeds": 1,
+        "tested": 987
+      },
+      {
+        "length": 15,
+        "seeds": 3,
+        "tested": 1597
+      },
+      {
+        "length": 16,
+        "seeds": 0,
+        "tested": 2584
+      }
+    ]
+  },
+  "squared_leakage": [
+    {
+      "layer_2": "0",
+      "layer_3": "1/7",
+      "length": 10,
+      "motif": "0"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "1/38",
+      "length": 10,
+      "motif": "10"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "2/91",
+      "length": 10,
+      "motif": "10100"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "1/12",
+      "length": 12,
+      "motif": "0"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "3/155",
+      "length": 12,
+      "motif": "10"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "3/188",
+      "length": 12,
+      "motif": "100"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "1/22",
+      "length": 15,
+      "motif": "0"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "2/185",
+      "length": 15,
+      "motif": "100"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "18/1837",
+      "length": 15,
+      "motif": "10100"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "1/26",
+      "length": 16,
+      "motif": "0"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "5/448",
+      "length": 16,
+      "motif": "10"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "1/35",
+      "length": 18,
+      "motif": "0"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "3/340",
+      "length": 18,
+      "motif": "10"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "5/642",
+      "length": 18,
+      "motif": "100"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "3/136",
+      "length": 20,
+      "motif": "0"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "7/981",
+      "length": 20,
+      "motif": "10"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "26/4755",
+      "length": 20,
+      "motif": "10100"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "1/70",
+      "length": 24,
+      "motif": "0"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "9/1826",
+      "length": 24,
+      "motif": "10"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "7/1528",
+      "length": 24,
+      "motif": "100"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "1/117",
+      "length": 30,
+      "motif": "0"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "3/959",
+      "length": 30,
+      "motif": "10"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "9/2990",
+      "length": 30,
+      "motif": "100"
+    },
+    {
+      "layer_2": "0",
+      "layer_3": "42/17503",
+      "length": 30,
+      "motif": "10100"
+    }
+  ],
+  "total_seeds_tested": 15109
+}
